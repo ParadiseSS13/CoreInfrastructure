@@ -45,6 +45,26 @@ services:
       internal:
         ipv4_address: 172.28.0.16
 
+  mediawiki_anubis:
+    image: ghcr.io/techarohq/anubis:latest
+    container_name: mediawiki_anubis
+    restart: unless-stopped
+
+    ports:
+      - "9201:9201"
+
+    environment:
+      BIND: ":9201"
+      TARGET: "http://172.28.0.16:9200"
+      DIFFICULTY: "4"
+      SERVE_ROBOTS_TXT: "false"
+      ED25519_PRIVATE_KEY_HEX: "${MEDIAWIKI_ANUBIS_KEY}"
+
+    networks:
+      internal:
+        ipv4_address: 172.28.0.28
+
+
 volumes:
   mediawiki-images:
   mediawiki-skins:

@@ -75,6 +75,7 @@ networks:
   # 0.25: ss14 nginx          8085
   # 0.26: prs api             8086
   # 0.27: ss13 nginx          8087
+  # 0.28: mw anubis           9201
   internal:
     ipam:
       driver: default
