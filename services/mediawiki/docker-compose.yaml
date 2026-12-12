@@ -56,7 +56,7 @@ services:
     environment:
       BIND: ":9201"
       TARGET: "http://172.28.0.16:9200"
-      DIFFICULTY: "4"
+      DIFFICULTY: "12"
       SERVE_ROBOTS_TXT: "false"
       ED25519_PRIVATE_KEY_HEX: "${MEDIAWIKI_ANUBIS_KEY}"
       BASE_PREFIX: "/wiki"
