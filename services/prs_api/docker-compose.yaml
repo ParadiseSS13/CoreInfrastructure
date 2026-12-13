@@ -1,6 +1,6 @@
 services:
   prs_api:
-    image: docker-internal.paradisestation.org/paradise/prs-api:20261213.183525-7fc7304
+    image: docker-internal.paradisestation.org/paradise/prs-api:20261213.192003-9ccdb1f
     container_name: prs_api
     ports:
       - "8086:8086"
@@ -22,6 +22,7 @@ services:
       DBUSER: ${DBUSER}
       DBPASS: ${DBPASS}
       DBDB: ${DBDB}
+      GAMEDB: ${GAMEDB}
       PGDBHOST: ${PGDBHOST}
       PGDBUSER: ${PGDBUSER}
       PGDBPASS: ${PGDBPASS}
