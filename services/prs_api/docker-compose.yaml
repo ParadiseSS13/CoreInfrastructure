@@ -1,6 +1,6 @@
 services:
   prs_api:
-    image: docker-internal.paradisestation.org/paradise/prs-api:20261125.230616-bca1bde
+    image: docker-internal.paradisestation.org/paradise/prs-api:20261213.183525-7fc7304
     container_name: prs_api
     ports:
       - "8086:8086"
@@ -31,6 +31,7 @@ services:
       BYOND_SERVER: ${BYOND_SERVER}
       BYOND_PORT: ${BYOND_PORT}
       BYOND_COMMSKEY: ${BYOND_COMMSKEY}
+      USER_WHITELIST: ${USER_WHITELIST}
 
     networks:
       internal:
