@@ -1,6 +1,6 @@
 services:
   forums_nginx:
-    image: docker-public.paradisestation.org/paradise/paraphp:20261219.143525-229d7e7
+    image: docker-public.paradisestation.org/paradise/paraphp:20261219.144958-8ac3a0a
     container_name: forums_nginx
     restart: unless-stopped
 
