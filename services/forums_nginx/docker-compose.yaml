@@ -1,0 +1,19 @@
+services:
+  forums_nginx:
+    image: docker-public.paradisestation.org/paradise/paraphp:20261119.193740-1c53c7b
+    container_name: forums_nginx
+    restart: unless-stopped
+
+    ports:
+      - "8088:8080"
+
+    volumes:
+      - nginx-forums:/var/www/html
+      - ./crontab:/etc/crontabs/nobody
+
+    networks:
+      internal:
+        ipv4_address: 172.28.0.29
+
+volumes:
+  nginx-forums:
