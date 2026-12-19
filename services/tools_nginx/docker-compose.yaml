@@ -1,6 +1,6 @@
 services:
   tools_nginx:
-    image: docker-public.paradisestation.org/paradise/paraphp:20261217.204156-d23ca9f
+    image: docker-public.paradisestation.org/paradise/paraphp:20261219.143525-229d7e7
     container_name: tools_nginx
     restart: unless-stopped
 
