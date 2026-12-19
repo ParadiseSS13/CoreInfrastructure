@@ -1,6 +1,6 @@
 services:
   taskdaemon:
-    image: docker-public.paradisestation.org/paradise/taskdaemon:20261219.202720-675db37
+    image: docker-public.paradisestation.org/paradise/taskdaemon:20261219.233621-66872aa
     container_name: taskdaemon
     restart: unless-stopped
     networks:
