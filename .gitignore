@@ -2,6 +2,7 @@ services/alice/config.toml
 services/bab/local.json
 services/cc_exporter/appsettings.json
 services/forumdaemon/config.toml
+services/forums_nginx/crontab
 services/mediawiki/LocalSettings.php
 services/mediawiki_14/LocalSettings.php
 services/public_api/appsettings.json
