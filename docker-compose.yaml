@@ -8,8 +8,6 @@ include:
   - services/bab/docker-compose.yaml
   # CC Exporter
   - services/cc_exporter/docker-compose.yaml
-  # ForumDaemon - internal only, comment out if youre a public dev
-  - services/forumdaemon/docker-compose.yaml
   # Forums NGINX
   - services/forums_nginx/docker-compose.yaml
   # IP2ASN Helper
@@ -66,7 +64,7 @@ networks:
   # 0.14: mariadb             3306
   # 0.15: mw core             9100
   # 0.16: mw nginx            9200
-  # 0.17: forumdaemon         6434
+  # 0.17: forumdaemon         6434 RETIRED
   # 0.18: bab                 8181
   # 0.19: tools_nginx         8081
   # 0.20: url_shortener_nginx 8082

@@ -4,9 +4,8 @@ This repository contains the docker compose project that manages the core compon
 
 - ALICE - The discord bot
 - Authentik - Authentication and RBAC for backend resources
-- CC Exporter - Exporter that powers the [Centcom Ban DB](https://centcom.melonmesa.com/)
 - BAB - Byond authentication bridge to allow OIDC sign-in with BYOND accounts
-- ForumDaemon - System that posts log links on ban appeals amongst other things
+- CC Exporter - Exporter that powers the [Centcom Ban DB](https://centcom.melonmesa.com/)
 - IP2ASN - Internal tool to get the ASN associated with an IP
 - MariaDB - Database for SS13 and other ancilliary services
 - MediaWiki - Wiki for the SS13 server
@@ -16,15 +15,17 @@ This repository contains the docker compose project that manages the core compon
 - PostgreSQL - Used to back Authentik and possibly SS14 in the future
 - PRs API - API used for the SS13 PR voting system
 - Public API - The public API for round and profiler stats
+- Robust.Cdn - Versioned SS14 content distribution system
+- SS14.Admin - SS14 game admin panel
 - Taskdaemon - Java project that orchestrates various backend tasks within Paradise
-- URL Shortener NGINX - Webservice for `paradise13.org` - the URL shortener domain
 - Valkey - Redis fork used as a message broker
 - Various NGINX instances
   - Tools NGINX - Webserver to host various tools that use Authentik signin
   - SS14 NGINX - Main landing page for that
+  - SS13 NGINX - Main landing page for that
+  - Forums NGINX - Dedicated host just for the forums
+  - URL Shortener NGINX - Webservice for `paradise13.org` - the URL shortener domain
 - YTDLP - Hosted `yt-dlp` API for the ingame "Play Internet Sound" feature
-- Robust.Cdn - Versioned SS14 content distribution system
-- SS14.Admin - SS14 game admin panel
 
 This is a fairly standard docker compose stack, and most generic instructions regarding docker compose should be applicable here.
 
@@ -35,7 +36,6 @@ This is a fairly standard docker compose stack, and most generic instructions re
 Some of these projects are internal, or need custom mounts, and will need removing from the stack if you are doing testing. These projects are:
 
 - ALICE (Internal)
-- ForumDaemon (Internal)
 - PRS API (This will be public at some point, I am just too ashamed of the code)
 - Tools NGINX (Relies on hardcoded `/mnt/espresso_logs` and `/mnt/espresso_assets`)
 

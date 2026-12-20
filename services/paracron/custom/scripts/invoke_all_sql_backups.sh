@@ -9,16 +9,16 @@ SQL_USER=backup_user
 MYSQL_HOST=172.28.0.14
 MYSQL_PORT=3306
 declare -A MYSQL_DBS=(
-    # Forums
-    ["paradise_forums"]="/data/mysql_backups/forums" 
-    # Game DB
-    ["paradise_gamedb"]="/data/mysql_backups/gamedb"
     # PR DB
     ["aa07_pr_voting"]="/data/mysql_backups/prs"
+    # Game DB
+    ["paradise_gamedb"]="/data/mysql_backups/gamedb"
     # TGS DB
     ["paradise_tgs_espresso3"]="/data/mysql_backups/tgs"
     # Wiki DB
     ["paradise_wiki"]="/data/mysql_backups/wiki"
+    # Forums (XF)
+    ["paradise_xenforo"]="/data/mysql_backups/xenforo" 
     # SS14 Wiki DB
     ["paradise14_wiki"]="/data/mysql_backups/wiki14"
 )
