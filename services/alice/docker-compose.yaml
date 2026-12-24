@@ -1,6 +1,6 @@
 services:
   alice:
-    image: docker-internal.paradisestation.org/paradise/alice:20260913.220125-c6c9344
+    image: docker-internal.paradisestation.org/paradise/alice:20261224.234846-145b450
     container_name: alice
     restart: unless-stopped
     networks:
