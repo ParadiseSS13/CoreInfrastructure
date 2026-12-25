@@ -58,6 +58,7 @@ services:
       TARGET: "http://172.28.0.16:9200"
       SERVE_ROBOTS_TXT: "false"
       ED25519_PRIVATE_KEY_HEX: "${MEDIAWIKI_ANUBIS_KEY}"
+      POLICY_FNAME: "/data/cfg/botPolicies.yaml"
       BASE_PREFIX: "/wiki"
 
     volumes:
